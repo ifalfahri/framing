@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "plugin:check": "tsc -p figma-plugin/tsconfig.json --noEmit",
+    "plugin:build": "tsc -p figma-plugin/tsconfig.json --noEmit && node figma-plugin/build.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },
@@ -16,6 +18,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@figma/plugin-typings": "^1.143.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
@@ -24,6 +27,7 @@
     "oxlint": "^1.94.0",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
   }
 }

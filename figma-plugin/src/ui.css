@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: var(--figma-color-bg-secondary, #1c1c1e);
+  --bg-panel: var(--figma-color-bg, #151517);
+  --bg-elevated: var(--figma-color-bg-tertiary, #232327);
+  --bg-active: var(--figma-color-bg-selected, #323238);
+  --border: var(--figma-color-border, rgba(255, 255, 255, 0.1));
+  --text-primary: var(--figma-color-text, #f4f4f6);
+  --text-secondary: var(--figma-color-text-secondary, #a1a1aa);
+  --text-muted: var(--figma-color-text-tertiary, #787884);
+  --accent-bg: var(--figma-color-bg-brand, #0d99ff);
+  --accent-fg: var(--figma-color-text-onbrand, #ffffff);
+}
+
+.figma-light {
+  --bg-canvas: var(--figma-color-bg-secondary, #ececef);
+  --bg-panel: var(--figma-color-bg, #ffffff);
+  --bg-elevated: var(--figma-color-bg-tertiary, #f3f3f5);
+  --bg-active: var(--figma-color-bg-hover, #e4e4e7);
+  --border: var(--figma-color-border, rgba(0, 0, 0, 0.1));
+  --text-primary: var(--figma-color-text, #111113);
+  --text-secondary: var(--figma-color-text-secondary, #52525b);
+  --text-muted: var(--figma-color-text-tertiary, #71717a);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-panel);
+  color: var(--text-primary);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 12px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--text-primary);
+  border: 2px solid var(--bg-panel);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.plugin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}

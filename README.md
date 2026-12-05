@@ -23,3 +23,23 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## Figma Plugin
+
+**framing** also ships as a local Figma plugin in `figma-plugin/` sharing the exact same OKLCH harmonizer and WebGL2 engine, with three output modes:
+
+1. **Native Fills** *(default)* — Stacked native Figma `GRADIENT_RADIAL` / `GRADIENT_LINEAR` fills with Oklab-sampled intermediate stops so gradients stay luminous and **100% editable in Figma's Fill panel**.
+2. **Mesh Blobs** — Clipped backdrop frame with draggable, recolorable `LAYER_BLUR` vector ellipses.
+3. **Shader PNG** — Pixel-exact WebGL2 shader render with film grain.
+
+Every wrapped frame also registers an **"Edit in framing"** relaunch button in Figma's right-hand Properties panel.
+
+### Load in Figma Desktop
+
+```bash
+npm install
+npm run plugin:build
+```
+
+Then in Figma Desktop: **Plugins → Development → Import plugin from manifest...** and select `figma-plugin/manifest.json`.
+
